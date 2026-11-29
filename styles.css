@@ -1479,6 +1479,16 @@ html:lang(el) .hero-slide-title {
     border-radius: 3px;
 }
 
+.about-page-image-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.about-page-image-pair img {
+    aspect-ratio: 4 / 5;
+}
+
 .about-visual img.about-page-image {
     display: block;
     margin-top: 2vh;
@@ -1540,6 +1550,10 @@ html:lang(el) .hero-slide-title {
     .about-visual img {
         min-height: 440px;
     }
+
+    .about-visual .about-page-image-pair img {
+        min-height: 0;
+    }
 }
 
 @media (max-width: 640px) {
@@ -1569,6 +1583,10 @@ html:lang(el) .hero-slide-title {
 
     .about-visual img {
         min-height: 360px;
+    }
+
+    .about-page-image-pair {
+        gap: 8px;
     }
 
 
@@ -1718,7 +1736,7 @@ linear-gradient(10deg,
 }
 
 .photo2 {
-    background-image: url("media/bedroom-balcony.webp");
+    background-image: url("media/house-cuisine.webp");
     background-size: cover;
     background-position: center;
     width: 100%;
