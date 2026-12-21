@@ -27,6 +27,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@300;400;500;600;700&family=Commissioner:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../styles.css">
+    <!-- Cloudflare Turnstile client script -->
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
     <div class="page-layout">
@@ -103,6 +105,8 @@
                                 <textarea id="message" name="message" rows="5" required placeholder="Γράψτε το μήνυμά σας εδώ..."></textarea>
                             </div>
 
+                            <!-- Cloudflare Turnstile widget; the site key is public. -->
+                            <div class="cf-turnstile" data-sitekey="0x4AAAAAAG6dgOTOG_o82DCt"></div>
                             <button type="submit" id="submitBtn" data-loading-text="ΑΠΟΣΤΟΛΗ...">ΑΠΟΣΤΟΛΗ ΜΗΝΥΜΑΤΟΣ</button>
                             <div id="form-message" role="status" aria-live="polite"></div>
                         </form>

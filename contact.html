@@ -27,6 +27,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;500;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <!-- Cloudflare Turnstile client script -->
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
     <div class="page-layout">
@@ -103,6 +105,8 @@
                                 <textarea id="message" name="message" rows="5" required placeholder="Type your message here..."></textarea>
                             </div>
 
+                            <!-- Cloudflare Turnstile widget; the site key is public. -->
+                            <div class="cf-turnstile" data-sitekey="0x4AAAAAAG6dgOTOG_o82DCt"></div>
                             <button type="submit" id="submitBtn" data-loading-text="Sending...">Send message</button>
                             <div id="form-message" role="status" aria-live="polite"></div>
                         </form>
