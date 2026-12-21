@@ -1742,6 +1742,13 @@ linear-gradient(10deg,
 
 }
 
+@media (max-width: 1032px) {
+    .about-hero {
+        background-image: linear-gradient(rgba(12, 14, 18, 0.45), rgba(62, 86, 86, 0.25)),
+            url("media/hero-images/la-maison-vert-amande-about-frame-hero-mobile.webp");
+    }
+}
+
 
 
 .two-photos {
