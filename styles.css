@@ -2306,6 +2306,14 @@ form {
     margin-top:50px;
 }
 
+.contact-honeypot {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
 .form-col {
     padding: 10vh 5vw;
     display: flex;

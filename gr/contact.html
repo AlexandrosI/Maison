@@ -62,6 +62,12 @@
                             <input type="hidden" name="lang" value="gr">
                             <input type="hidden" name="redirect" value="gr/contact.html">
 
+                            <!-- Honeypot field: real visitors should leave this blank. -->
+                            <div class="contact-honeypot" aria-hidden="true">
+                                <label for="contact-website">Website</label>
+                                <input type="text" id="contact-website" name="website" tabindex="-1" autocomplete="off">
+                            </div>
+
                             <div class="input-row">
                                 <div class="col-half form-group">
                                     <label for="name">ΟΝΟΜΑ</label>
