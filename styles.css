@@ -11,6 +11,7 @@ Sections
 9. Industry Focus Section - line 626
 10. Contact Intro Section - line 748
 11. Contact Page - line 1765
+12. Prices Page - line 2497
 */
 
 @import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css");
@@ -423,7 +424,7 @@ html:lang(el) .p-hero-section-title {
     color: var(--color-secondary);
 }
 
-/* Products dropdown: opens on hover or keyboard focus (desktop) */
+/* Navigation dropdowns open on hover or keyboard focus (desktop). */
 
 .nav-dropdown {
     position: relative;
@@ -584,7 +585,7 @@ font-size:20px;
         align-items: flex-start;
         width: 100%;
         gap: 30px;
-        padding-top: 30px;
+        padding: 30px;
     }
 
     .header-nav a {
@@ -608,7 +609,7 @@ font-size:20px;
 
     }
 
-    /* Mobile: product categories are revealed with the adjacent toggle button. */
+    /* Mobile: dropdown links are revealed with the adjacent toggle button. */
     .nav-dropdown {
         width: 100%;
         flex-wrap: wrap;
@@ -652,9 +653,9 @@ font-size:20px;
         position: static;
         display: none;
         flex: 0 0 100%;
-        gap: 20px;
+        gap: 30px;
         min-width: 0;
-        padding: 20px 0 0 18px;
+        padding: 20px 0 0;
         border: 0;
         box-shadow: none;
         transform: none;
@@ -670,7 +671,20 @@ font-size:20px;
     }
 
     .nav-dropdown-menu a {
+        display: block;
+        position: relative;
         font-size: 0.75rem;
+        padding-left: 18px;
+        border-bottom: 0;
+    }
+
+    .nav-dropdown-menu a::after {
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        left: 18px;
+        border-bottom: 1px solid var(--color-border);
+        content: "";
     }
 
 }
@@ -2478,4 +2492,97 @@ form {
     max-width:62ch;
     margin-bottom:8vh;
 
+}
+
+/* Prices page */
+
+.prices-section {
+    background-color: var(--color-background);
+}
+
+.prices-intro {
+    max-width: 72ch;
+    margin: 0 auto 38px;
+    text-align: center;
+}
+
+.prices-intro .about-description {
+    margin: 18px 0 0;
+}
+
+.prices-table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--color-border);
+}
+
+.prices-table {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.prices-table th:last-child,
+.prices-table td:last-child {
+    text-align: center;
+}
+
+.prices-table caption {
+    padding: 0 0 14px;
+    color: var(--color-text-muted);
+    text-align: left;
+}
+
+.prices-table th,
+.prices-table td {
+    padding: 18px 22px;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.prices-table th {
+    background-color: var(--color-background-alt);
+    font-weight: 400;
+}
+
+.prices-table tbody tr:nth-child(even) {
+    background-color: var(--color-background-alt);
+}
+
+.prices-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+@media (max-width: 1032px) {
+    .prices-table th,
+    .prices-table td {
+        padding: 14px 16px;
+    }
+}
+
+@media (max-width: 640px) {
+    .prices-table {
+        min-width: 0;
+        table-layout: fixed;
+    }
+
+    .prices-table th:first-child,
+    .prices-table td:first-child {
+        width: 68%;
+    }
+
+    .prices-table th:last-child,
+    .prices-table td:last-child {
+        width: 32%;
+    }
+
+    .prices-table th,
+    .prices-table td {
+        padding: 12px 8px;
+    }
+
+    .prices-season-dates {
+        display: block;
+        margin-top: 4px;
+    }
 }

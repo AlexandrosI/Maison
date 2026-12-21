@@ -144,6 +144,7 @@ function initLanguageSwitcher(retriesLeft) {
         '/spatholado.html',
         '/find.html',
         '/nearby.html',
+        '/prices.html',
         '/petrothalassa.html',
         '/contact.html'
     ];
