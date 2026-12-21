@@ -1227,6 +1227,14 @@ html:lang(el) .hero-slide-title {
 }
 
 @media (max-width: 1032px) {
+    #house-hero .hero-slide[data-slide-index="1"] {
+        background-image: url("media/hero-images/la-maison-vert-amande-home-living-room-mobile.webp");
+    }
+
+    #house-hero .hero-slide[data-slide-index="2"] {
+        background-image: url("media/hero-images/la-maison-vert-amande-bathroom-mobile.webp");
+    }
+
     .hero-slider {
         min-height: 74vh;
     }
