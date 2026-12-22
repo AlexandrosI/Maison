@@ -1,0 +1,21 @@
+# La Maison Vert Amande
+
+> Official website for La Maison Vert Amande, a boutique guesthouse in Petrothalassa, Ermionida, Greece.
+
+The site is available in English, French, and Greek. It includes information about the house, location, nearby places, seasonal prices, products, and contacting the owners.
+
+## Main pages
+
+- [Home](https://lamaisonvertamande.com/)
+- [About](https://lamaisonvertamande.com/about.html)
+- [The House](https://lamaisonvertamande.com/the-house.html)
+- [Find Us](https://lamaisonvertamande.com/find.html)
+- [Nearby](https://lamaisonvertamande.com/nearby.html)
+- [Prices](https://lamaisonvertamande.com/prices.html)
+- [Products](https://lamaisonvertamande.com/products.html)
+- [Contact](https://lamaisonvertamande.com/contact.html)
+
+## Other languages
+
+- [French home page](https://lamaisonvertamande.com/fr/)
+- [Greek home page](https://lamaisonvertamande.com/gr/)
